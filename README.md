@@ -47,6 +47,8 @@ NBDT 2021. [[paper](https://arxiv.org/abs/2108.01210)] [[code](https://github.co
 
 - **FALCON**: Few-shot Algorithms for Consistent Neural Decoding (FALCON) Benchmark [[paper](https://openreview.net/forum?id=FN02v4nD8y)] [[project page](https://snel-repo.github.io/falcon/)]
 
+- **BrainFMBench**: An open, living benchmark of structural brain MRI foundation models, MedAGI @ MICCAI 2026. [[paper](https://papers.miccai.org/miccai-2026-sat/paper/MedAGI_025.pdf)] [[code](https://github.com/epics-lab/BrainFMBench)] [[leaderboard](https://www.epics-lab.ca/BrainFMBench/)]
+
 ### Large-scale datasets and repositories
 
 - Allen Brain Observatory [[website](https://observatory.brain-map.org/visualcoding/)]
